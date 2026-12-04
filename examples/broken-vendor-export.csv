@@ -1,0 +1,5 @@
+﻿invoice_id, sku ,customer,amount,status
+INV-00147,00123,Acme Studio,149.00,paid
+INV-00148,00124,"Northwind, LLC",$240.00,pending
+INV-00147,00125,Orbit Labs,95.50,paid,EXTRA_SHIFTED_COL
+INV-00149,9007199254740993,Delta Co,310.00,paid
