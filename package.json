@@ -1,0 +1,36 @@
+{
+  "name": "@aitoolcast/csv-preflight-linter",
+  "version": "1.0.0",
+  "description": "Zero-dependency RFC 4180 CSV preflight linter & schema drift checker (UTF-8 BOM, shifted columns, bad quotes, leading-zero IDs, >53-bit integers, duplicate keys, and n8n Code Node generator).",
+  "type": "module",
+  "main": "./csv-linter.mjs",
+  "exports": {
+    ".": "./csv-linter.mjs"
+  },
+  "bin": {
+    "csv-preflight": "./bin/csv-preflight.mjs"
+  },
+  "scripts": {
+    "test": "node --test csv-linter.test.mjs"
+  },
+  "keywords": [
+    "csv",
+    "csv-validator",
+    "csv-linter",
+    "schema-drift",
+    "n8n",
+    "data-validation",
+    "rfc4180",
+    "cli"
+  ],
+  "homepage": "https://aitoolcast.com/tools/csv-validator/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AIToolcast/csv-preflight-linter.git"
+  },
+  "author": "AI Toolcast <theaitoolcast@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
